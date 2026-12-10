@@ -1,7 +1,8 @@
 ---
 title: "Hack The Box"
 weight: 10
-bookCollapseSection: false
+params:
+  bookFlatSection: true
 ---
 
 # Hack The Box

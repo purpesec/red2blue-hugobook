@@ -1,7 +1,8 @@
 ---
 title: "TryHackMe"
 weight: 20
-bookCollapseSection: false
+params:
+  bookFlatSection: true
 ---
 
 # TryHackMe

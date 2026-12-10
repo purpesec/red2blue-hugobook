@@ -1,7 +1,8 @@
 ---
 title: "PortSwigger"
 weight: 30
-bookCollapseSection: false
+params:
+  bookFlatSection: true
 ---
 
 # PortSwigger

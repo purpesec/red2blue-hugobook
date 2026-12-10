@@ -37,9 +37,10 @@ enableGitInfo = false
     weight = 40
 
 [params]
-  BookTheme = 'auto'
+  BookTheme = 'light'
   BookToC = true
   BookBreadcrumbs = true
+  BookPageLinks = true
   BookSection = 'writeups'
   BookDateFormat = '2 Jan 2006'
   BookSearch = true
