@@ -37,7 +37,7 @@ enableGitInfo = false
     weight = 40
 
 [params]
-  BookTheme = 'light'
+  BookTheme = 'dark'
   BookToC = true
   BookBreadcrumbs = true
   BookPageLinks = true
