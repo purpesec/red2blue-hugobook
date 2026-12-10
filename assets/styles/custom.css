@@ -1,52 +1,6 @@
-/* Paleta Negro Obsidiana + Verde Esmeralda Sobrio (estilo HTB / terminal) */
-:root[data-theme="dark"] {
-  --body-background: #0a0c0e;
-  --body-font-color: #e2e8f0;
-  --icon-filter: brightness(0) invert(1);
-
-  --color-link: #34d399;
-  --color-visited-link: #10b981;
-
-  --gray-100: #111519;
-  --gray-200: #1f2933;
-  --gray-500: #8b98a5;
-
-  --color-accent-default: #34d399;
-  --color-accent-note: #38bdf8;
-  --color-accent-tip: #34d399;
-  --color-accent-important: #a78bfa;
-  --color-accent-warning: #fbbf24;
-  --color-accent-caution: #f87171;
-}
-
-.book-menu a.active {
-  color: #34d399;
-  font-weight: 600;
-}
-
-.book-search input {
-  background: #111519;
-  border: 1px solid var(--gray-200);
-}
-
-.book-search input:focus {
-  border-color: #34d399;
-  outline: none;
-}
-
-.markdown code {
-  background: #141a20;
-  border: 1px solid #1f2933;
-}
-
+/* Ajustes mínimos respetando íntegramente el tema oficial ayu-dark de Hugo Book */
 .markdown pre {
-  background: #0f1317 !important;
   border: 1px solid var(--gray-200);
-}
-
-.markdown pre code {
-  background: transparent;
-  border: none;
 }
 
 .markdown img {

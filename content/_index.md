@@ -1,6 +1,5 @@
 ---
 title: "Purpe · Writeups"
-bookToc: false
 ---
 
 # Purpe · Writeups
