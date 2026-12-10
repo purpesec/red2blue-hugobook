@@ -1,0 +1,47 @@
+baseURL = 'https://purpesec.github.io/red2blue-hugobook/'
+title = 'Purpe · Writeups'
+theme = 'hugo-book'
+defaultContentLanguage = 'es'
+locale = 'es-ES'
+
+copyright = '[© CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode)'
+
+disablePathToLower = true
+enableGitInfo = false
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 3
+  [markup.highlight]
+    style = 'base16-snazzy'
+
+[menu]
+  [[menu.after]]
+    name = 'GitHub · Red2Blue'
+    url = 'https://github.com/purpesec/red2blue-learning'
+    weight = 10
+  [[menu.after]]
+    name = 'YouTube'
+    url = 'https://www.youtube.com/@purpesec'
+    weight = 20
+  [[menu.after]]
+    name = 'Discord'
+    url = 'https://discord.gg/XskbCQU8qD'
+    weight = 30
+  [[menu.after]]
+    name = 'Instagram'
+    url = 'https://www.instagram.com/anth269c/'
+    weight = 40
+
+[params]
+  BookTheme = 'auto'
+  BookToC = true
+  BookBreadcrumbs = true
+  BookSection = 'writeups'
+  BookDateFormat = '2 Jan 2006'
+  BookSearch = true
+  BookComments = false
+  BookPortableLinks = 'warning'
